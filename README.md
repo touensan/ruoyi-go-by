@@ -49,6 +49,14 @@
 
 ![代码生成](docs/screenshots/code-generator.png)
 
+## 准备一台服务器
+
+**如果还没买服务器，我们极力推荐[雨云](https://www.rainyun.com/awa_?s=ruoyigoby)。**
+
+[![雨云新人优惠，邀请码 awa](docs/images/rainyun-offer.png)](https://www.rainyun.com/awa_?s=ruoyigoby)
+
+[前往雨云注册](https://www.rainyun.com/awa_?s=ruoyigoby)（推广链接），邀请码 **`awa`**。注册未满 3 个月并绑定微信的用户可按[活动规则](https://www.rainyun.com/docs/platform/reward/agent)领取首月五折券，适用产品和实际折扣以结算页为准。
+
 ## 后端运行
 
 Release 包已包含 Linux x86_64 后端和构建后的前端。下载 `ruoyi-go-by-v1.1.4-linux-x86_64.tar.gz` 与 `SHA256SUMS` 校验后，复制并修改 `application-example.yaml` 即可准备运行。源码方式按下列步骤构建。
