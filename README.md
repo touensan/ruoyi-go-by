@@ -92,3 +92,12 @@ npm run build:prod
 ## 许可证
 
 本项目使用 MIT License。第三方依赖仍以各自许可证为准。
+
+问题反馈：[wsygxb@qq.com](mailto:wsygxb@qq.com)
+
+<details>
+<summary>微信</summary>
+
+<img src="docs/contact/wechat-feedback.jpg" width="240" alt="微信二维码">
+
+</details>
